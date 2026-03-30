@@ -1,0 +1,16 @@
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+frontend/dist/
+backend/*.log
+backend/*.err.log
+
+.DS_Store
+Thumbs.db
+
+*.sqlite-shm
+*.sqlite-wal
+
+dom*.txt
+*.png

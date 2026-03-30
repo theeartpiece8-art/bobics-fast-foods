@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: addictive-flavours-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm run server
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: 20
